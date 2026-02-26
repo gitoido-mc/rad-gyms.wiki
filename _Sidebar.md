@@ -1,4 +1,2 @@
-<div align="center">[[Rad Gyms wiki]]
-
-[[Configuration]]
-</div>
+<div align="center">[[Rad Gyms wiki]]</div>
+<div align="center">[[Configuration]]</div>
